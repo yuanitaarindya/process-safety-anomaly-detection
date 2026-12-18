@@ -74,3 +74,46 @@ Dataset testbed tidak mewakili seluruh fasilitas industri atau sistem hidrogen. 
 ### Anomaly Detection Timeline
 ![Anomaly Detection Timeline](test_timeline.png)
 
+
+
+## Hasil dan Pembahasan
+
+| Evaluation Metric | Logistic Regression | Random Forest |
+|---|---:|---:|
+| Accuracy | 54.50% | 75.06% |
+| Precision | 42.02% | 76.02% |
+| Recall | 61.04% | 47.46% |
+| F1-score | 49.78% | 58.43% |
+| Average Precision | 44.05% | 78.92% |
+
+Random Forest menghasilkan accuracy, precision, F1-score,
+dan average precision yang lebih tinggi dibandingkan
+Logistic Regression. Namun, Logistic Regression memiliki
+recall yang lebih tinggi.
+
+Dalam konteks Process Safety, false negative menjadi
+perhatian karena kondisi anomali dapat gagal terdeteksi.
+Oleh karena itu, pemilihan model tidak boleh hanya
+didasarkan pada accuracy.
+
+## Interactive Prediction Dashboard
+
+Notebook dilengkapi dashboard interaktif yang memungkinkan
+pengguna memilih skenario normal atau anomali, memasukkan
+parameter sensor, dan melihat hasil klasifikasi serta skor
+anomali dari model Random Forest.
+
+## Kesimpulan
+
+Machine learning memiliki potensi untuk mendukung condition
+monitoring dan deteksi anomali pada sistem proses industri.
+
+Random Forest menunjukkan performa klasifikasi yang
+lebih baik berdasarkan F1-score pada penelitian ini.
+Namun, model masih memiliki keterbatasan dalam mendeteksi
+anomali aktual.
+
+Penelitian ini merupakan prototipe akademik dan belum
+dapat menggantikan sistem proteksi keselamatan industri
+yang telah tervalidasi.
+
