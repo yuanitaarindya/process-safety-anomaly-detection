@@ -117,3 +117,22 @@ Penelitian ini merupakan prototipe akademik dan belum
 dapat menggantikan sistem proteksi keselamatan industri
 yang telah tervalidasi.
 
+
+
+## Sensitivity Analysis of Anomaly Detection Threshold
+
+Sensitivity analysis was performed by varying the Random
+Forest classification threshold from 0.10 to 0.90.
+
+The analysis evaluates the trade-off between anomaly
+detection sensitivity, false negatives, and false
+positives from a process safety perspective.
+
+![Threshold Sensitivity Analysis](threshold_sensitivity.png)
+
+This exploratory analysis highlights the importance of
+balancing missed anomaly detection and false alarms.
+
+Operational threshold selection requires separate
+validation and industrial field assessment.
+
