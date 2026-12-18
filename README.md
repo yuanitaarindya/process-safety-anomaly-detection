@@ -58,3 +58,19 @@ Dataset testbed tidak mewakili seluruh fasilitas industri atau sistem hidrogen. 
 3. [Scikit-learn documentation](https://scikit-learn.org/stable/).
 4. [Google Colab FAQ](https://research.google.com/colaboratory/faq.html).
 5. IEC 61511, Functional safety – Safety instrumented systems for the process industry sector (rujukan konseptual, bukan klaim kepatuhan).
+   
+
+## Results and Visualization
+
+### Model Performance Comparison
+![Model Comparison](model_comparison.png)
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrices.png)
+
+### Feature Importance
+![Feature Importance](feature_importance.png)
+
+### Anomaly Detection Timeline
+![Anomaly Detection Timeline](test_timeline.png)
+
