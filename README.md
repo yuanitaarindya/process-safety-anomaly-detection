@@ -2,7 +2,7 @@
 
 Proyek UAS | Python • Google Colab • Supervised Machine Learning
 
-**Nama/NIM:** isi identitas Anda.
+**Nama/NIM:** Yuanita Arindya / 2506564355
 
 ## Latar belakang & tujuan
 
