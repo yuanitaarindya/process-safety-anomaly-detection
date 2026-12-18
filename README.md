@@ -1,4 +1,5 @@
 # Machine Learning-Based Anomaly Detection for Industrial Process Safety
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuanitaarindya/process-safety-anomaly-detection/blob/main/Process_Safety_Anomaly_Detection.ipynb)
 
 Proyek UAS | Python • Google Colab • Supervised Machine Learning
 
